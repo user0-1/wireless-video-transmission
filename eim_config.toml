@@ -1,0 +1,26 @@
+path = 'D:\software\Espressif-6.1'
+idf_path = 'D:\software\Espressif-6.1\v6.1\esp-idf'
+esp_idf_json_path = 'D:\software\Espressif-6.1\tools'
+tool_download_folder_name = 'C:\Espressif\dist'
+tool_install_folder_name = 'C:\Espressif\tools'
+target = ["esp32s3"]
+idf_versions = ["v6.1"]
+tools_json_file = "tools/tools.json"
+config_file_save_path = "eim_config.toml"
+non_interactive = true
+wizard_all_questions = false
+mirror = "https://dl.espressif.cn/github_assets"
+idf_mirror = "https://jihulab.com/esp-mirror"
+pypi_mirror = "https://pypi.tuna.tsinghua.edu.cn/simple"
+recurse_submodules = true
+install_all_prerequisites = true
+skip_prerequisites_check = false
+cleanup = false
+skip_components_download = false
+python_env_folder_name = "python"
+activation_script_path_override = 'C:\Espressif\tools'
+python_version_override = "python313"
+create_bat_activation_script = true
+
+[idf_features_per_version]
+"v6.1" = []

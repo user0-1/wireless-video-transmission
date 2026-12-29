@@ -1,0 +1,25 @@
+# Large ESP-IDF installer archive: keep locally; source URL and SHA-256 are recorded in 环境升级_交接记录.md
+/downloads/esp-idf-v6.1.zip
+
+# Generic tools and third-party components: install/fetch separately, do not version here
+/工具/eim-cli-windows-x64-v0.21.1.exe
+/camera_demo/components/esp32-camera/
+/camera_demo/components/esp_jpeg/
+
+# ESP-IDF generated dependencies and build trees
+**/build/
+**/managed_components/
+
+# Local machine configuration backups remain local
+/logs/config-backup-20261229/
+
+# Language and editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp

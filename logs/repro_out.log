@@ -1,0 +1,30 @@
+IDF PowerShell Environment
+-------------------------
+Environment variables set:
+IDF_PATH: D:\software\Espressif-6.1\v6.1\esp-idf
+IDF_TOOLS_PATH: C:\Espressif\tools
+IDF_PYTHON_ENV_PATH: C:\Espressif\tools\python\v6.1\venv
+
+Custom commands available:
+idf.py - Use this to run IDF commands (e.g., idf.py build)
+esptool.py
+espefuse.py
+espsecure.py
+otatool.py
+parttool.py
+
+Python environment activated.
+You can now use IDF commands and Python tools.
+=== direct cmake ===
+cmake version 4.0.3
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+CMAKE_DIRECT_EXIT=0
+=== cmake after cd to Chinese path ===
+cmake version 4.0.3
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+CMAKE_CHINESE_CWD_EXIT=0
+=== ninja ===
+1.12.1
+NINJA_EXIT=0

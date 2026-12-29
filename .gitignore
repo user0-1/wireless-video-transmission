@@ -3,8 +3,7 @@
 
 # Generic tools and third-party components: install/fetch separately, do not version here
 /工具/eim-cli-windows-x64-v0.21.1.exe
-/camera_demo/components/esp32-camera/
-/camera_demo/components/esp_jpeg/
+/camera_demo/offline_components/
 
 # ESP-IDF generated dependencies and build trees
 **/build/

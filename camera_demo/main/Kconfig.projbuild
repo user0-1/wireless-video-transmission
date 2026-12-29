@@ -1,0 +1,40 @@
+menu "Camera UDP Demo"
+
+    config CAM_DEMO_WIFI_SSID
+        string "Soft-AP SSID"
+        default "ESP32-CAM-DEMO"
+
+    config CAM_DEMO_WIFI_PASSWORD
+        string "Soft-AP WPA2 password (empty for open AP)"
+        default "12345678"
+
+    config CAM_DEMO_UDP_DESTINATION
+        string "Ground-station IPv4 address or AP subnet broadcast"
+        default "192.168.4.255"
+
+    config CAM_DEMO_UDP_PORT
+        int "UDP video destination port"
+        range 1 65535
+        default 5000
+
+    config CAM_DEMO_FRAME_PERIOD_MS
+        int "Capture pacing interval in milliseconds"
+        range 10 1000
+        default 33
+
+    config CAM_DEMO_JPEG_QUALITY
+        int "OV2640 JPEG quality (0 best, 63 worst)"
+        range 0 63
+        default 12
+
+    choice CAM_DEMO_FRAMESIZE
+        prompt "Camera frame size"
+        default CAM_DEMO_FRAMESIZE_VGA
+
+        config CAM_DEMO_FRAMESIZE_VGA
+            bool "VGA 640x480"
+        config CAM_DEMO_FRAMESIZE_QVGA
+            bool "QVGA 320x240"
+    endchoice
+
+endmenu
